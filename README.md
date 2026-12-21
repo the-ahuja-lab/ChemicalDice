@@ -24,7 +24,7 @@ biology and chemistry?*
 ## Concept
 
 <div align="center">
-  <img src="Images/CDI.png" alt="ChemicalDice Integrator Overview" width="750">
+  <img src="Images/CDI_FLOW.gif" alt="ChemicalDice Integrator Overview" width="750">
 </div>
 
 ## What the system does
